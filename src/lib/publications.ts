@@ -18,7 +18,7 @@ export const PUBLICATIONS = [
         publisher: "International Journal of Artificial Intelligence in Education",
         quarter: "Q1",
         type: "Journal",
-        slug: "AI",
+        slug: "IJAIE",
         line: "aai",
   },
 
