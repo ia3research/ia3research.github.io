@@ -10,6 +10,19 @@ export const PUBLICATIONS = [
         slug: "",
         line: "",
     }*/
+   {
+        title: "Determining Valuable E-Learning Resources through Feature Selection for Prediction Based on Student Interactions",
+        authors: "Alex Martínez-Martínez, Raul Montoliu, Inmaculada Remolar",
+        doi: " https://doi.org/10.1016/j.ijaied.2026.100017",
+        year: 2026,
+        publisher: "International Journal of Artificial Intelligence in Education",
+        quarter: "Q1",
+        type: "Journal",
+        slug: "AI",
+        line: "aai",
+  },
+
+
 
     {
         title: "A Sensor-Error Correction Framework for Wi-Fi RTT-Based Indoor Localization",
